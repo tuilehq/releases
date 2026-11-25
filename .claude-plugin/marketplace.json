@@ -13,7 +13,7 @@
       "name": "tuile",
       "source": "./claude-plugin",
       "description": "Keep track of the work, not just the agents. Gives Claude Code your tuile tasks and work order: capture tasks, pick the next one, and write progress back to the task so it outlives the chat.",
-      "version": "0.6.6",
+      "version": "0.6.13",
       "category": "productivity",
       "homepage": "https://tuile.dev",
       "license": "MIT"

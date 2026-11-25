@@ -12,6 +12,9 @@ In Claude Code:
 /plugin install tuile@tuile
 ```
 
+To receive updates automatically, open `/plugin`, select the tuile marketplace under **Marketplaces**, and choose **Enable auto-update**.
+If you also installed the skills directly, use `/skills` to turn off one entry for each shared skill in that scope.
+
 ## What you get
 
 | Command | What it does |
@@ -22,6 +25,7 @@ In Claude Code:
 | `/tuile:handoff [task]` | Writes this session's progress and next steps back to the task |
 
 Claude can also use every tuile command as a tool, and it reads tuile's user guide when you ask how something works.
+The plugin includes the task-workspace, user-guide, Electron, design-state, and Zensical skills.
 
 ## Setup
 

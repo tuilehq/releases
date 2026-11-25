@@ -4,41 +4,48 @@ summary: Install tuile on a Mac, or build it on Linux.
 
 # Install
 
+On a Mac, download the app and drag it to Applications.
+On Linux there is no download yet: you build `tuile` from source.
+
 ## Mac
 
-tuile runs on Macs with Apple silicon.
+tuile runs on Macs with Apple silicon (M1 or newer) and macOS 13 or later.
 It is free to download and use, for personal or commercial work.
 
 1. Download [the newest tuile for Mac](https://github.com/tuilehq/releases/releases/latest/download/tuile-macos-arm64.dmg).
    Earlier versions are on [releases](https://github.com/tuilehq/releases/releases).
-2. Open it and drag **Tuile** to Applications.
-3. Open Tuile from Applications.
+2. Open the download and drag **Tuile** to Applications.
+3. Open **Tuile** from Applications.
 
-The app is signed and notarized by Apple, so it opens without a warning. It
-updates itself: it checks for a new version every four hours, downloads it in
-the background, and installs it when you click **Update ready** or next quit.
+The app is signed and notarized.
+It includes the `tuile` command and the tools it needs to open your first workspace.
+See [Get started](get-started.md) to pick a folder and connect an AI.
 
-The app brings everything it needs, including the `tuile` command. On first
-open it offers to set up what your Mac is missing; see
-[Get started](get-started.md).
+### Updates
+
+tuile checks for updates every four hours and downloads them in the background.
+An update installs when you click **Update ready** or the next time you quit.
+If tuile says it can't update itself, drag it to Applications and open it from there.
 
 ## Linux
 
-There is no Linux download yet. You can build the `tuile` command and the
-desktop window from source if you have access to the source repository.
+You can build the `tuile` command and the desktop window from source if you have access to the source repository.
 You need Git, a C compiler, tmux, [rustup](https://rustup.rs) and, for the window, Node 24.
-Clone the repository you were given, then run these from its folder:
 
-```sh
-cargo build --locked --release -p app-tui
-mkdir -p ~/.local/bin
-install -m 755 target/release/tuile ~/.local/bin/tuile
-tuile --version
-```
+1. Clone the repository you were given, and open its folder.
+2. Build and install the command:
 
-Make sure `~/.local/bin` is on your `PATH`. That is the whole terminal app.
-For the window, run `npm ci` and then `npm run app` in `web/desktop`; the
-repository's `docs/INSTALL-LINUX.md` lists the system libraries it needs.
+   ```sh
+   cargo build --locked --release -p app-tui
+   mkdir -p ~/.local/bin
+   install -m 755 target/release/tuile ~/.local/bin/tuile
+   tuile --version
+   ```
+
+3. Make sure `~/.local/bin` is on your `PATH`.
+   That is the whole terminal app.
+4. For the window, run `npm ci` and then `npm run app` in `web/desktop`.
+   The repository's `docs/INSTALL-LINUX.md` lists the system libraries the window needs, and the Electron setup and sandbox permissions it asks for on newer Ubuntu.
 
 ## Optional extras
 
@@ -52,6 +59,6 @@ It uses the `gh` sign-in you already have.
 
 ## Uninstall
 
-Drag **tuile** from Applications to the Bin. Your tasks and settings stay
-in `~/.tuile`; delete that folder too if you want them gone. See
-[Your data](your-data.md).
+Drag **Tuile** from Applications to the Trash.
+Your tasks and settings stay in `~/.tuile`; delete that folder too if you want them gone.
+See [Your data](your-data.md).

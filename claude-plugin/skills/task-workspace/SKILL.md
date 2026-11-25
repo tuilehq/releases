@@ -47,34 +47,30 @@ asked. Planning, status, due dates, snooze and dispatch permission are separate.
 For projects, milestones, planning or snooze, read
 [tasks-and-planning](references/tasks-and-planning.md).
 
-## Verification and handoff
+## Task lifecycle
 
-Check only requirements actually proved. Add Verification checks linked to the
-DoD, attach proof as work proceeds, and leave results to a reviewer, the owner or
-the check runner. A session holding the claim cannot pass its own checks. A linked
-DoD item stays unchecked until its checks pass or do not apply.
+Before starting task work, read [task-lifecycle](references/task-lifecycle.md),
+or `tuile skill show --topic task-lifecycle` when references are unavailable.
+It is the shared Plan -> Implement -> Independent verification -> Complete contract.
+Plan DoD, linked Verification and Next Steps before implementation; update actions
+as work changes and retain proof and verification attempts across restarts.
+Use fixed-revision verification (the implementing session may verify), one infrastructure retry and
+at most five repair rounds; unresolved work needs an explicit blocked or
+adjudication outcome with a reason and next action.
+An unfinished handback is allowed and must say what remains and why.
 
-Testing is the normal agent handoff; use In Review when human judgment is needed.
-Older workspaces may use In Review for both. Handing back is how the owner hears
-of finished work: `tuile work release` on a task in Testing or In Review, or a
-turn that ends holding one, puts it in their Inbox as ready for review, with the
-final summary and the `prs` field. So set both first, and never end with work
-waiting on the owner while the task still says In Progress. Checking the last obligation can
-advance to that handoff, never directly to Done. A completion timer does not prove
-acceptance, and delivery, review, landing and installation remain separate facts.
-
-Before code work or closeout, read
-[code-and-delivery](references/code-and-delivery.md) for isolated worktrees,
-background landing, Git evidence and future-validation splits. Keep `--next` to
-three one-line actions and `--final-summary` to three plain sentences. Put full
-hashes and actual PR URLs in stock Git fields, read before replacing them, and
-verify the task's JSON readback. Never move unfinished delivery, failed tests or
-required review to a follow-up just to finish the source task.
+Read [code-and-delivery](references/code-and-delivery.md) for worktrees, delivery
+fields and future-validation splits.
+Keep `--next` to three one-line actions and `--final-summary` to three plain
+sentences; read the task's JSON back after updates.
+Never move unfinished delivery, failed tests or required review to a follow-up
+just to finish the source task.
 
 ## Conditional workflows
 
 | When needed | Read, or use its name with `tuile skill show --topic` |
 | --- | --- |
+| Every task, verification, retries, repair and handback | [task-lifecycle](references/task-lifecycle.md) |
 | Readiness, installation, harness identity, Pi execution | [setup-and-harness](references/setup-and-harness.md) |
 | Code work, worktrees, verification, delivery, future validation | [code-and-delivery](references/code-and-delivery.md) |
 | Projects, milestones, planning, snooze, DoD versus legacy AC | [tasks-and-planning](references/tasks-and-planning.md) |

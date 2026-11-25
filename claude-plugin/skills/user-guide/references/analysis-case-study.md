@@ -19,7 +19,7 @@ This formatted example uses the verified monthly totals and the app's colours.
 ## Start with a worksheet and sales data
 
 On **Analysis**, open a worksheet with a sales source available under **Worksheet settings…** → **Allowed data sources**.
-Connect an AI provider first if you have not completed [Get started](get-started.md#the-first-run).
+Connect an AI provider first if you have not completed [Get started](get-started.md#open-your-first-workspace).
 The example uses a table called `sales`, with text columns `month` and `region` and a numeric `units` column:
 
 | month | region | units |
@@ -94,4 +94,4 @@ Reopening the worksheet after a reload preserved the table and **Ready for revie
 
 For your next request, use **Ask for changes…** to refine this widget or **New** to add another.
 See [Inbox](inbox.md) for other ways to answer questions and [Agents](agents.md) for following a conversation.
-If work stops progressing, see [An agent is stuck](troubleshooting.md#an-agent-is-stuck).
+If work stops progressing, see [An agent is stuck](troubleshooting.md#unstick-an-agent).

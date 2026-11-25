@@ -10,10 +10,17 @@ metadata:
 tuile is one place for a person's work and the AI agents doing it:
 one ordered list of tasks across all their projects, agents that work on
 those tasks, an Inbox where agents wait for answers, and a Library of the
-project's docs. Everything stays on the person's computer.
+project's docs.
 
 Read only the page the question needs. Each page is short. Answer in the
 guide's words and name the key or menu the person would use.
+If their version or platform changes the steps, ask which one they use.
+
+In ChatGPT, this guide can explain steps and help draft a task for the user
+to paste into tuile. The guide itself gives you no access to the user's
+workspace. When local access is unavailable, give the user the steps to
+perform there. Run the CLI only in a session that actually has it and can
+access the intended workspace.
 
 | Page | Read it for |
 |---|---|

@@ -1,12 +1,19 @@
 #!/bin/sh
+newest=""
+for candidate in /Applications/*.app/Contents/Resources/bin/tuile "$HOME"/Applications/*.app/Contents/Resources/bin/tuile; do
+    if [ -f "$candidate" ] && [ -x "$candidate" ]; then
+        if [ -z "$newest" ] || [ "$candidate" -nt "$newest" ]; then
+            newest="$candidate"
+        fi
+    fi
+done
 for candidate in \
+    "$newest" \
     "$(command -v tuile 2>/dev/null)" \
     "$HOME/.local/bin/tuile" \
     "$HOME/.cargo/bin/tuile" \
     /opt/homebrew/bin/tuile \
-    /usr/local/bin/tuile \
-    /Applications/*.app/Contents/Resources/bin/tuile \
-    "$HOME"/Applications/*.app/Contents/Resources/bin/tuile
+    /usr/local/bin/tuile
 do
     if [ -n "$candidate" ] && [ -f "$candidate" ] && [ -x "$candidate" ]; then
         exec "$candidate" "$@"

@@ -26,8 +26,13 @@ as Library pages, and the work agents do there.
 
 ## What leaves your computer
 
-tuile itself sends nothing anywhere. It has no analytics and no cloud service.
-Data leaves only when you use something that needs the network:
+tuile has no cloud service. On its own it sends only an update check and one
+anonymous heartbeat a day, which lets us count how many installs are used each
+week. A heartbeat holds a random install id, which part of tuile sent it, the
+version, the macOS major version and the chip family, and nothing about you or
+your work. Turn it off in Settings › Privacy or with `DO_NOT_TRACK=1`; the
+[privacy policy](https://tuile.dev/privacy/) has the details.
+Other data leaves only when you use something that needs the network:
 
 | When you | tuile talks to |
 |---|---|

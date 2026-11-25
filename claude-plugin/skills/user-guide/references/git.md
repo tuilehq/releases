@@ -39,3 +39,5 @@ tuile wait pr 42 --until checks-settled --timeout 30m
 
 `tuile wait` lets a script or agent wait for checks to finish without polling.
 It exits 0 when they settle and 2 on timeout.
+
+For a local task branch, see [Queue a worktree landing](command-line.md#queue-a-worktree-landing).
