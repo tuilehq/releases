@@ -1,0 +1,48 @@
+name: Bug report
+description: Report something in tuile that isn't working as expected.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve tuile. Issues are public, so please leave out keys, tokens and private code.
+  - type: input
+    id: version
+    attributes:
+      label: tuile version
+      description: Find it in the app's About window, or run `tuile build-id` in Terminal.
+      placeholder: e.g. 0.6.19
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version and Mac chip
+      placeholder: e.g. macOS 15.2, Apple M3
+    validations:
+      required: false
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, what happened, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or logs
+      description: Drag images here. If you attach logs, read them first, since they can name your tasks and folders.
+    validations:
+      required: false

@@ -18,7 +18,7 @@ jobs:
       - name: Refuse anything but distribution files
         run: |
           set -euo pipefail
-          allowed='^(README\.md|LICENSE(-[A-Z-]+)?|\.gitattributes|\.github/workflows/public-files\.yml|\.claude-plugin/marketplace\.json|claude-plugin/(LICENSE|README\.md|\.mcp\.json|bin/find-cli|\.claude-plugin/(plugin\.json|icon\.png)|skills/[A-Za-z0-9/_-]+\.(md|html)))$'
+          allowed='^(README\.md|LICENSE(-[A-Z-]+)?|\.gitattributes|\.github/workflows/public-files\.yml|\.github/ISSUE_TEMPLATE/(bug_report|feature_request|config)\.yml|\.claude-plugin/marketplace\.json|claude-plugin/(LICENSE|README\.md|\.mcp\.json|bin/find-cli|\.claude-plugin/(plugin\.json|icon\.png)|skills/[A-Za-z0-9/_-]+\.(md|html)))$'
           extra="$(git ls-files | grep -Ev "$allowed" || true)"
           if [[ -n "$extra" ]]; then
             echo "These files may not be published here:" >&2

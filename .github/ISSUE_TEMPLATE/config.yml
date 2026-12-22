@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: tuile documentation
+    url: https://tuile.dev/docs/
+    about: Read the user guide, install steps and troubleshooting.
+  - name: Download tuile for Mac
+    url: https://tuile.dev/download
+    about: Get the latest version of tuile.
+  - name: Contact
+    url: https://tuile.dev/contact/
+    about: Ask a question or send private feedback.
