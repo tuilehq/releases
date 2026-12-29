@@ -16,7 +16,7 @@ This repository holds the official downloads and the public issue tracker. The p
 2. Open the DMG and drag **Tuile** to Applications.
 3. Open Tuile from Applications.
 
-tuile needs a Mac with Apple silicon (M1 or newer) and macOS 13 or later. The app is signed and notarized by Apple. It checks for updates and installs them when you click **Update ready** or the next time you quit.
+The Mac version needs Apple silicon (M1 or newer) and macOS 13 or later. The app is signed and notarized by Apple. It checks for updates and installs them when you click **Update ready** or the next time you quit.
 
 tuile is available for Linux: get `tuile-linux-amd64.deb` or `tuile-linux-x86_64.tar.gz` from [the latest release](https://github.com/tuilehq/releases/releases/latest). There is no download for Intel Macs or Windows yet.
 
