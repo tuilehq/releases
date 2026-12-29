@@ -19,5 +19,5 @@ do
         exec "$candidate" "$@"
     fi
 done
-echo "tuile is not installed. Download it from https://tuile.dev/download (Macs with Apple silicon), open it once, then restart Claude Code." >&2
+echo "tuile is not installed. Download it from https://tuile.dev/download (Macs with Apple silicon, or Linux x86_64), open it once, then restart Claude Code." >&2
 exit 127

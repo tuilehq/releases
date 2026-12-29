@@ -3,7 +3,7 @@ contact_links:
   - name: tuile documentation
     url: https://tuile.dev/docs/
     about: Read the user guide, install steps and troubleshooting.
-  - name: Download tuile for Mac
+  - name: Download tuile for Mac and Linux
     url: https://tuile.dev/download
     about: Get the latest version of tuile.
   - name: Contact

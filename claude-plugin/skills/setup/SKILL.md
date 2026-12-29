@@ -11,8 +11,8 @@ Check whether this Claude Code can reach tuile, then tell the person, in a few p
 1. Call the tuile `doctor` tool.
    If the tuile tools are missing or fail to start, run `"${CLAUDE_PLUGIN_ROOT}/bin/find-cli" --version` instead.
 2. If tuile is not installed, say what it is in two sentences:
-   tuile is a free Mac app that keeps one ordered list of your work across projects, hands tasks to Claude Code, and collects agents' questions in one Inbox; everything stays on your Mac.
-   Then give the steps: download it from https://tuile.dev/download (Macs with Apple silicon), drag it to Applications, open it once and click **Set it up**, then restart Claude Code.
+   tuile is a free app for Mac and Linux that keeps one ordered list of your work across projects, hands tasks to Claude Code, and collects agents' questions in one Inbox; everything stays on your computer.
+   Then give the steps: download it from https://tuile.dev/download (Macs with Apple silicon, or Linux x86_64), install it, open it once and click **Set it up**, then restart Claude Code.
    Stop there.
 3. If tuile is installed, summarize what `doctor` reported in at most five lines, problems first.
    If the current folder is a Git repository that tuile does not manage yet, say that opening tuile in it (`tuile` in a terminal here, or the window's Add project) sets it up.
