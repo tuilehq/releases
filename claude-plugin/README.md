@@ -29,8 +29,8 @@ The plugin includes the task-workspace, user-guide, Electron, design-state, and 
 
 ## Setup
 
-tuile is a free Mac app (Apple silicon).
-Download it from [tuile.dev/download](https://tuile.dev/download), drag it to Applications, open it once and click **Set it up**.
+tuile is a free app for Mac (Apple silicon) and Linux (x86_64).
+Download it from [tuile.dev/download](https://tuile.dev/download), install it, open it once and click **Set it up**.
 Then restart Claude Code and run `/tuile:setup`.
 
 ## License
@@ -38,5 +38,5 @@ Then restart Claude Code and run `/tuile:setup`.
 This plugin is MIT licensed ([LICENSE](LICENSE)).
 The tuile app it connects to has its own license, which comes with the download.
 
-Your tasks stay on your Mac.
+Your tasks stay on your computer.
 The plugin changes no Claude Code settings; `tuile harness install --agent claude` adds tuile's claim hooks and status line if you want them.

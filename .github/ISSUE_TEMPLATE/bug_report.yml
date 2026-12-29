@@ -18,8 +18,8 @@ body:
   - type: input
     id: macos
     attributes:
-      label: macOS version and Mac chip
-      placeholder: e.g. macOS 15.2, Apple M3
+      label: Operating system and version
+      placeholder: e.g. macOS 15.2, Apple M3, or Ubuntu 24.04 (x86_64)
     validations:
       required: false
   - type: textarea

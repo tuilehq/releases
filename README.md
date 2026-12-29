@@ -2,7 +2,7 @@
 
 **One place for all your work, and every agent doing it.**
 
-tuile is a local-first desktop app for Mac. It keeps your tasks, docs and agent conversations in one window, with one Inbox for the questions your agents ask. Hand a task to Claude Code, Codex or any model through [Pi](https://github.com/earendil-works/pi), and switch models without losing context. Your tasks and pages stay on your Mac.
+tuile is a local-first desktop app for Mac and Linux. It keeps your tasks, docs and agent conversations in one window, with one Inbox for the questions your agents ask. Hand a task to Claude Code, Codex or any model through [Pi](https://github.com/earendil-works/pi), and switch models without losing context. Your tasks and pages stay on your computer.
 
 This repository holds the official downloads and the public issue tracker. The product source is private.
 
@@ -10,15 +10,15 @@ This repository holds the official downloads and the public issue tracker. The p
 - Download: [tuile.dev/download](https://tuile.dev/download)
 - User guide: [tuile.dev/docs](https://tuile.dev/docs/)
 
-## Download for Mac
+## Download for Mac and Linux
 
 1. Download tuile from [tuile.dev/download](https://tuile.dev/download), or get the newest `tuile-<version>-macos-arm64.dmg` from [the latest release](https://github.com/tuilehq/releases/releases/latest).
 2. Open the DMG and drag **Tuile** to Applications.
 3. Open Tuile from Applications.
 
-tuile needs a Mac with Apple silicon (M1 or newer) and macOS 13 or later. The app is signed and notarized by Apple. It checks for updates and installs them when you click **Update ready** or the next time you quit.
+The Mac version needs Apple silicon (M1 or newer) and macOS 13 or later. The app is signed and notarized by Apple. It checks for updates and installs them when you click **Update ready** or the next time you quit.
 
-There is no download for Intel Macs, Linux or Windows yet.
+tuile is available for Linux: get `tuile-linux-amd64.deb` or `tuile-linux-x86_64.tar.gz` from [the latest release](https://github.com/tuilehq/releases/releases/latest). There is no download for Intel Macs or Windows yet.
 
 ## Use it from Claude Code
 
@@ -70,7 +70,7 @@ Issues are public, so leave out keys, tokens and private code. If you attach log
 
 ## The terminal app
 
-tuile was called Switchbard, and its command `sbt`, until November 2026. The terminal releases through **v0.4.0-alpha.4** have been withdrawn. The Mac app now brings the `tuile` command with it, and there is no separate terminal download yet.
+tuile was called Switchbard, and its command `sbt`, until November 2026. The terminal releases through **v0.4.0-alpha.4** have been withdrawn. The Mac and Linux apps now bring the `tuile` command with them, and there is no separate terminal download yet.
 
 ## Licensing
 
